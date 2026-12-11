@@ -13,6 +13,9 @@
   - doc, document that RedBeat supports both Redis and Valkey servers, with
     intent to maintain both absent major upstream behaviour changes, and
     that redis-py is the only supported client library, #301
+  - doc, explain that beat only honours a task's decorator queue when the
+    task is registered in the beat process, and how to route entries with
+    imports, task_routes or entry options, fixes #159
   - doc, document how to list every stored entry, and note that
     `RedBeatScheduler.schedule` is a due-window query rather than the whole
     schedule, fixes #155
